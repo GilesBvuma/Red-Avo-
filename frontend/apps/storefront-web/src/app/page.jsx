@@ -1,5 +1,6 @@
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import Nav from '@/components/Nav/Nav';
 import Hero from '@/components/Hero/Hero';
 import Ticker from '@/components/Ticker/Ticker';
@@ -13,6 +14,7 @@ import styles from './home.module.css';
 export default function Home() {
   return (
     <div className={styles.homeWrapper}>
+      <ComingSoonBanner />
       {/* Watermark layer — fixed behind all content */}
       <div className={styles.watermarkLayer} aria-hidden="true">
         <img src="/images/logo3 - footer.png" alt="" className={`${styles.wm} ${styles.wm1}`} />

@@ -1,5 +1,6 @@
 ﻿'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import { useState } from 'react';
 import Nav from '@/components/Nav/Nav';
 import Footer from '@/components/Footer/Footer';
@@ -31,6 +32,7 @@ export default function CheckBalancePage() {
 
   return (
     <>
+      <ComingSoonBanner />
       <Nav />
       <main className={styles.main}>
         <Image src="/images/logo3 - footer.png" alt="" width={800} height={800} className={`${styles.watermark} ${styles.watermark1}`} unoptimized />

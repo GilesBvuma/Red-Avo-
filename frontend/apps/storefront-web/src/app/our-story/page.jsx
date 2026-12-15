@@ -1,5 +1,6 @@
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import Image from 'next/image';
 import Nav from '@/components/Nav/Nav';
 import Footer from '@/components/Footer/Footer';
@@ -10,6 +11,7 @@ import styles from './OurStory.module.css';
 export default function OurStoryPage() {
   return (
     <>
+      <ComingSoonBanner />
       <Nav />
       <main className={styles.main}>
         {/* Watermarks */}

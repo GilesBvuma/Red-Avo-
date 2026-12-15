@@ -1,5 +1,6 @@
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import Nav from '@/components/Nav/Nav';
 import Footer from '@/components/Footer/Footer';
 import styles from '../info.module.css';
@@ -7,6 +8,7 @@ import styles from '../info.module.css';
 export default function PrivacyPage() {
   return (
     <>
+      <ComingSoonBanner />
       <Nav />
       <main className={styles.main}>
         <div className={styles.container}>

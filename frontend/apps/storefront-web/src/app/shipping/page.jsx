@@ -1,5 +1,6 @@
 ﻿'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import Image from 'next/image';
 import Nav from '@/components/Nav/Nav';
 import Footer from '@/components/Footer/Footer';
@@ -8,6 +9,7 @@ import styles from '../info.module.css';
 export default function ShippingPage() {
   return (
     <>
+      <ComingSoonBanner />
       <Nav />
       <main className={styles.main}>
         {/* Watermarks */}

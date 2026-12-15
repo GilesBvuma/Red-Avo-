@@ -1,5 +1,6 @@
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Nav from '@/components/Nav/Nav';
@@ -104,6 +105,7 @@ export default function GiftCardShopPage() {
   if (added) {
     return (
       <>
+        <ComingSoonBanner />
         <Nav />
         <main className={styles.page}>
           <div className={styles.successCard}>
@@ -130,6 +132,7 @@ export default function GiftCardShopPage() {
 
   return (
     <>
+      <ComingSoonBanner />
       <Nav />
       <main className={styles.page}>
 
