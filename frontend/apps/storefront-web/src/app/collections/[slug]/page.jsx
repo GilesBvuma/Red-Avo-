@@ -1,6 +1,7 @@
 // This file is auto-generated to mirror the shop page functionality
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import React, { useState, useEffect, useRef } from 'react';
 import { useParams, useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
@@ -207,6 +208,7 @@ export default function CollectionSlugPage() {
   if (loading) {
     return (
       <>
+        <ComingSoonBanner />
         <Nav />
         <main style={{ minHeight: '60vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <p style={{ color: '#9ca3af' }}>Loading collection…</p>
@@ -219,6 +221,7 @@ export default function CollectionSlugPage() {
   if (notFound || !collection) {
     return (
       <>
+        <ComingSoonBanner />
         <Nav />
         <main style={{ minHeight: '60vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 16 }}>
           <p style={{ fontSize: '1.4rem', fontWeight: 700, color: '#1a2b4a' }}>Collection not found</p>
@@ -282,6 +285,7 @@ export default function CollectionSlugPage() {
 
   return (
     <>
+      <ComingSoonBanner />
       <Nav />
       <main className={styles.page}>
         {/* ── HERO ── */}

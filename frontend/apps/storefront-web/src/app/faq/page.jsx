@@ -1,5 +1,6 @@
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import Image from 'next/image';
 import Nav from '@/components/Nav/Nav';
 import Footer from '@/components/Footer/Footer';
@@ -35,6 +36,7 @@ const faqSchema = {
 export default function FAQPage() {
   return (
     <>
+      <ComingSoonBanner />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

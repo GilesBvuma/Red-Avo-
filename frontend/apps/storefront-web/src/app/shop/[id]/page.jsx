@@ -1,5 +1,6 @@
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import React, { useState, useEffect, use } from 'react';
 import Nav from '@/components/Nav/Nav';
 import Footer from '@/components/Footer/Footer';
@@ -84,6 +85,7 @@ export default function ProductPage({ params }) {
   if (loading) {
     return (
       <div className={styles.page}>
+        <ComingSoonBanner />
         <Nav />
         <div className={styles.main}>
           <div className={styles.loading}>Loading product details...</div>
@@ -96,6 +98,7 @@ export default function ProductPage({ params }) {
   if (error || !product) {
     return (
       <div className={styles.page}>
+        <ComingSoonBanner />
         <Nav />
         <div className={styles.main}>
           <div className={styles.loading}>{error || 'Product not found'}</div>
@@ -181,6 +184,7 @@ export default function ProductPage({ params }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
         />
       )}
+      <ComingSoonBanner />
       <Nav />
 
       <main className={styles.main}>

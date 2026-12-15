@@ -1,5 +1,6 @@
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import Nav from '@/components/Nav/Nav';
 import Footer from '@/components/Footer/Footer';
 import CollectionHero from '@/components/CollectionPage/CollectionHero';
@@ -9,6 +10,7 @@ import CollectionsGrid from '@/components/CollectionsGrid/CollectionsGrid';
 export default function CollectionsPage() {
   return (
     <>
+      <ComingSoonBanner />
       <Nav />
       <main>
         {/* Existing hero banner — unchanged */}

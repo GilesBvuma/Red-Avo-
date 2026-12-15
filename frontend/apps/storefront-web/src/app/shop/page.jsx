@@ -1,5 +1,6 @@
 'use client';
 
+import ComingSoonBanner from '@/components/ComingSoonBanner/ComingSoonBanner';
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import Nav from '@/components/Nav/Nav';
 import Footer from '@/components/Footer/Footer';
@@ -402,6 +403,7 @@ function ShopContent() {
 
   return (
     <div className={styles.page}>
+      <ComingSoonBanner />
       <Nav />
 
       {/* -- HERO -- */}
